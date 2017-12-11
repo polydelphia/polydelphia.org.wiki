@@ -1,7 +1,3 @@
-# polydelphia.org Site Development Wiki
-
-## TODO
-
 ## Content
 
 - link to the gateway page: https://www.facebook.com/Polydelphia/?ref=br_rs
